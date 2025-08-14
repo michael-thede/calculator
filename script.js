@@ -14,7 +14,25 @@ function divide(num1, num2){
     return num1 / num2;
 }
 
-console.log(add(3, 7));
-console.log(subtract(10, 3));
-console.log(multiply(7, 3));
-console.log(divide(10,2));
+function operate(num1, operator, num2){
+    switch (operator) {
+        case '+':
+            add(num1, num2);
+            break;
+        case '-':
+            subtract(num1, num2);
+            break;
+        case '*':
+            multiply(num1, num2);
+            break;
+        case '/':
+            divide(num1, num2);
+            break;
+        default:
+            break;
+    }
+}
+
+let firstNum = 0;
+let secondNum = 0;
+let operator = '';
